@@ -123,8 +123,8 @@ I help teams design and ship **reliable data platforms** on Azure Databricks —
 ### 🐍 Contribution Snake
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hridoy1335/hridoy1335/output/github-contribution-grid-snake-dark.svg">
-  <img src="https://raw.githubusercontent.com/hridoy1335/hridoy1335/output/github-contribution-grid-snake.svg" width="98%" alt="Contribution Snake"/>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hridoy1335/hridoy1335/output/github-contribution-grid-snake-dark.svg?v=2">
+  <img src="https://raw.githubusercontent.com/hridoy1335/hridoy1335/output/github-contribution-grid-snake.svg?v=2" width="98%" alt="Contribution Snake"/>
 </picture>
 
 </div>
