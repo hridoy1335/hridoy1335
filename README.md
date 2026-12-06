@@ -110,13 +110,13 @@ I help teams design and ship **reliable data platforms** on Azure Databricks —
 
 <div align="center">
 
-<img height="160" src="https://github-readme-stats.vercel.app/api?username=hridoy1335&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=2ED3F7" alt="GitHub Stats"/>
-<img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=hridoy1335&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=2ED3F7&langs_count=6" alt="Top Languages"/>
+<img height="160" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=hridoy1335&theme=tokyonight" alt="GitHub Stats"/>
+<img height="160" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=hridoy1335&theme=tokyonight" alt="Top Language"/>
 <img height="160" src="https://streak-stats.demolab.com?user=hridoy1335&theme=tokyonight&hide_border=true&background=0D1117" alt="GitHub Streak"/>
 
 <br/>
 
-<img width="98%" src="https://github-profile-trophy.vercel.app/?username=hridoy1335&theme=tokyonight&no-frame=true&no-bg=true&column=7" alt="Trophies"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=hridoy1335&theme=tokyonight" alt="Productive Time"/>
 
 <br/>
 
